@@ -1,0 +1,113 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definición de gradientes con colores de Coquimbo -->
+  <defs>
+    <linearGradient id="coquimboBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="oceanWave" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0284c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+    <!-- Filtro de sombra -->
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.25"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Corona estilizada (inspirada en el escudo) -->
+  <g filter="url(#shadow)">
+    <!-- Base de la corona -->
+    <path d="M 85 25 L 90 30 L 95 25 L 100 30 L 105 25 L 110 30 L 115 25 L 115 35 L 85 35 Z" fill="url(#goldAccent)"/>
+    <!-- Puntas de la corona -->
+    <circle cx="87.5" cy="23" r="2.5" fill="url(#goldAccent)"/>
+    <circle cx="97.5" cy="23" r="2.5" fill="url(#goldAccent)"/>
+    <circle cx="107.5" cy="23" r="2.5" fill="url(#goldAccent)"/>
+    <circle cx="112.5" cy="23" r="2.5" fill="url(#goldAccent)"/>
+    <!-- Brillos en la corona -->
+    <circle cx="100" cy="28" r="1.5" fill="#fef3c7" opacity="0.8"/>
+  </g>
+  
+  <!-- Escudo/Marco principal -->
+  <g filter="url(#shadow)">
+    <path d="M 100 40 L 130 50 L 130 85 Q 130 100 100 110 Q 70 100 70 85 L 70 50 Z" fill="url(#coquimboBlue)" stroke="#1e3a8a" stroke-width="2"/>
+  </g>
+  
+  <!-- Edificio municipal estilizado dentro del escudo -->
+  <g>
+    <!-- Edificio principal -->
+    <rect x="90" y="60" width="20" height="25" rx="1" fill="white" opacity="0.9"/>
+    <rect x="92" y="62" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="98" y="62" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="104" y="62" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="92" y="68" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="98" y="68" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="104" y="68" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="92" y="74" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="98" y="74" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <rect x="104" y="74" width="4" height="4" fill="url(#coquimboBlue)"/>
+    <!-- Puerta -->
+    <rect x="96" y="80" width="8" height="5" rx="0.5" fill="url(#goldAccent)"/>
+  </g>
+  
+  <!-- Estructura de organigrama -->
+  <!-- Línea principal desde el escudo -->
+  <path d="M 100 110 L 100 125" stroke="url(#coquimboBlue)" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Nodo distribuidor -->
+  <circle cx="100" cy="125" r="4" fill="url(#goldAccent)" filter="url(#shadow)"/>
+  
+  <!-- Líneas a departamentos -->
+  <path d="M 100 125 L 50 145" stroke="url(#coquimboBlue)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 100 125 L 100 145" stroke="url(#coquimboBlue)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 100 125 L 150 145" stroke="url(#coquimboBlue)" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Nodos de departamentos -->
+  <g filter="url(#shadow)">
+    <rect x="35" y="145" width="30" height="22" rx="4" fill="url(#coquimboBlue)"/>
+    <circle cx="50" cy="156" r="5" fill="white" opacity="0.9"/>
+    <rect x="42" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+    <rect x="50" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+    <rect x="54" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+  </g>
+  
+  <g filter="url(#shadow)">
+    <rect x="85" y="145" width="30" height="22" rx="4" fill="url(#coquimboBlue)"/>
+    <circle cx="100" cy="156" r="5" fill="white" opacity="0.9"/>
+    <rect x="92" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+    <rect x="100" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+    <rect x="104" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+  </g>
+  
+  <g filter="url(#shadow)">
+    <rect x="135" y="145" width="30" height="22" rx="4" fill="url(#coquimboBlue)"/>
+    <circle cx="150" cy="156" r="5" fill="white" opacity="0.9"/>
+    <rect x="142" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+    <rect x="150" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+    <rect x="154" y="153" width="3" height="6" fill="url(#coquimboBlue)"/>
+  </g>
+  
+  <!-- Olas decorativas en la parte inferior (representando el mar de Coquimbo) -->
+  <path d="M 20 180 Q 30 175 40 180 T 60 180 T 80 180 T 100 180 T 120 180 T 140 180 T 160 180 T 180 180" 
+        stroke="url(#oceanWave)" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 20 185 Q 35 182 50 185 T 80 185 T 110 185 T 140 185 T 170 185" 
+        stroke="url(#oceanWave)" stroke-width="1.5" fill="none" opacity="0.4" stroke-linecap="round"/>
+  
+  <!-- Detalles brillantes -->
+  <circle cx="75" cy="55" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="125" cy="60" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="100" cy="95" r="1" fill="white" opacity="0.6"/>
+</svg>
